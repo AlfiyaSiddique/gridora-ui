@@ -13,7 +13,7 @@ export function ForbiddenPage() {
         <Text c="dimmed" size="sm">
           Your role doesn’t include this area of Gridora. Ask an administrator if you think this is a mistake.
         </Text>
-        <Button component={Link} to="/" variant="light" mt="sm">
+        <Button component={Link} to="/floor" variant="light" mt="sm">
           Back to the floor map
         </Button>
       </Stack>

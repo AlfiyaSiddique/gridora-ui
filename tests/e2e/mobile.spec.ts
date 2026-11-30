@@ -9,7 +9,7 @@ test.use({ storageState: storageStatePath('technician') });
 
 test('the floor map works on a phone-sized screen', async ({ page, request }) => {
   const occupied = await Api.as(request, 'technician').occupiedLocation();
-  await page.goto('/');
+  await page.goto('/floor');
 
   // Whole floor visible, no sideways scrolling.
   await expect(page.locator('[data-testid^="cell-"]')).toHaveCount(25);
@@ -23,7 +23,7 @@ test('the floor map works on a phone-sized screen', async ({ page, request }) =>
   await page.getByRole('button', { name: 'Toggle navigation' }).click();
   await nav.getByRole('link', { name: 'Shuttle' }).click();
   await expect(page).toHaveURL(/\/shuttle$/);
-  await page.goto('/');
+  await page.goto('/floor');
 
   // Selecting an occupied cell opens a bottom sheet with its pallet.
   await cell(page, occupied.code).tap();

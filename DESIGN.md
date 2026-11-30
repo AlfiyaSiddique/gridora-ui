@@ -10,6 +10,7 @@ This document explains how I interpreted the brief, how the system is built, and
 | Load = palletise at A1, then shuttle to the destination | One atomic API call creates an in-stock `Pallet` at the chosen **free storage** location. A1 is transient, so nothing is ever stored there. |
 | Unload = return to A1 and leave stock | Stamps `unloaded_at` / `unloaded_by` on the pallet. The location becomes free immediately, with no separate "clear A1" step. |
 | Pallet number, barcode, product, quantity | **Pallet number** and **barcode** identify the physical pallet: each must be unique *among pallets in stock* (the barcode is treated as the pallet label, SSCC-style). The same pallet can be loaded again after it leaves. |
+| No self sign-up | The brief makes account creation an admin responsibility and only says users "log in". A public sign-up would bypass admin-controlled role assignment, so there is none. The public home page and login screen both say accounts come from an administrator. |
 | Roles | Admin = everything; Technician = stock operations; Auditor = read-only plus dashboard. Everyone can see the map, pallet details and the shuttle. |
 | Admin user management: create users, set/reset passwords, assign auditor/technician roles, remove access | Admins create **auditors and technicians** only. Admin accounts come from the seed (no in-app privilege escalation, and an admin can never lock out the last admin). "Remove access" **deactivates** the account rather than deleting it, so history keeps its author. |
 | Changes from other sessions within 5 s | Every client polls one warehouse snapshot endpoint every 2.5 s (paused in hidden tabs, refreshed on focus). |
@@ -86,7 +87,7 @@ Permissions are enforced on the backend by `accounts/permissions.py` (`IsAdmin`,
 1. **Traceable movement ledger.** Every load and unload records who and when. The dashboard shows a live activity feed, pallet details show who loaded the pallet and how long it has been in stock, and the inventory table shows dwell time. History is the ledger itself, so there is no separate snapshot table that could drift.
 2. **Find & place assist.** "Locate" highlights cells matching a pallet number, barcode, product or location code (Enter selects the first match), and the Load dialog pre-selects the **free slot nearest A1** by shuttle travel distance (Manhattan distance), with the list sorted by distance.
 
-Smaller touches: grid keyboard navigation (arrow keys), a live-sync indicator, a bottom-sheet details panel on mobile, and reduced-motion support.
+Smaller touches: a public home page (`/`) with an animated, decorative floor preview (no API data; disabled for reduced motion); grid keyboard navigation (arrow keys), a live-sync indicator, a bottom-sheet details panel on mobile, and reduced-motion support.
 
 ## 7. UI decisions
 
@@ -126,3 +127,16 @@ Smaller touches: grid keyboard navigation (arrow keys), a live-sync indicator, a
 - **History before the seed** does not exist, so the chart starts from the seeded week.
 - **Dev server in evaluation:** `npm start` runs Vite's dev server as requested. The first page load after start is slower while Vite compiles.
 - **Not done:** pagination of the users list (small scale), audit export (CSV), dark mode.
+
+### Future direction: multiple organisations (deliberately not built)
+
+The brief describes one warehouse with a fixed 5×5 floor, three seeded demo accounts and admin-created users, so Gridora is single-tenant on purpose. Self-service organisation sign-up was considered and deferred: it would change the product the brief specifies, and it would touch every query and test. If it were needed, the plan would be:
+
+- **Data model:** an `Organization` table (name, `columns`, `rows`, transfer-point code). `User`, `Location`, `Pallet` and `Shuttle` get a non-null `organization` foreign key. Unique constraints become per-organisation, e.g. `(organization, code)` for locations and `(organization, location) WHERE unloaded_at IS NULL` for stock.
+- **Sign-up:** one atomic endpoint creates the organisation, generates its grid, and creates its first admin with a validated password, protected by throttling and email verification. Existing user administration is unchanged, scoped to the admin's organisation.
+- **Tenant isolation (the main risk):**
+  - an organisation-scoped manager and a request-level helper, so every query filters by `request.user.organization`
+  - object lookups that return 404 rather than 403 across organisations
+  - a test matrix proving that one organisation can never read or change another's data
+- **Configurable floor:** capacity, the history "free" value, nearest-to-transfer distance and the grid layout are computed from the organisation's dimensions instead of the current constants (`STORAGE_CAPACITY = 24`, `COLUMNS`, `ROWS`).
+

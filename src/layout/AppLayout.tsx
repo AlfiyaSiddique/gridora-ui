@@ -1,6 +1,6 @@
 import { ActionIcon, AppShell, Avatar, Burger, Group, NavLink, Stack, Text, Tooltip } from '@mantine/core';
 import { useDisclosure } from '@mantine/hooks';
-import { NavLink as RouterNavLink, Outlet, useLocation } from 'react-router';
+import { Link, NavLink as RouterNavLink, Outlet, useLocation } from 'react-router';
 
 import {
   IconBuildingWarehouse,
@@ -25,7 +25,7 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
-  { to: '/', label: 'Floor map', icon: IconBuildingWarehouse },
+  { to: '/floor', label: 'Floor map', icon: IconBuildingWarehouse },
   { to: '/dashboard', label: 'Audit dashboard', icon: IconChartHistogram, capability: 'audit' },
   { to: '/shuttle', label: 'Shuttle', icon: IconForklift },
   { to: '/users', label: 'Users', icon: IconUsersGroup, capability: 'manageUsers' },
@@ -50,7 +50,9 @@ export function AppLayout() {
         <Group h="100%" px="md" justify="space-between" wrap="nowrap">
           <Group gap="sm" wrap="nowrap">
             <Burger opened={opened} onClick={toggle} hiddenFrom="sm" size="sm" aria-label="Toggle navigation" />
-            <Logo />
+            <Link to="/" aria-label="Gridora home" style={{ textDecoration: 'none' }}>
+              <Logo />
+            </Link>
           </Group>
           <Group gap="md" wrap="nowrap">
             <LiveIndicator />
@@ -72,10 +74,9 @@ export function AppLayout() {
                 key={item.to}
                 component={RouterNavLink}
                 to={item.to}
-                end={item.to === '/'}
                 label={item.label}
                 leftSection={<item.icon size={20} stroke={1.6} />}
-                active={item.to === '/' ? pathname === '/' : pathname.startsWith(item.to)}
+                active={pathname.startsWith(item.to)}
                 onClick={close}
                 className={classes.navLink}
               />

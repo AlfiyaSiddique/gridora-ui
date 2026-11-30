@@ -34,8 +34,9 @@ These were caught by tests, type checks, measurements or screenshot review, not 
 3. **Password hashing made login take ~4.6 s.** Django's default PBKDF2 (1,000,000 iterations) was measured at 4.6 s per hash on this laptop, and the free hosting tier has even less CPU. It caused E2E timeouts. Switched to Argon2id with OWASP baseline parameters (~0.15 s measured) and added a test that pins the parameters (`accounts/hashers.py`).
 4. **16 MB icon bundle in dev mode.** Request profiling showed Vite pre-bundling the entire Tabler icon set on every cold page load. Replaced it with per-icon imports through `src/components/icons.ts`, and lazy-loaded the chart library for the dashboard only (cold load went from 4.3 s to 2.9 s).
 5. **Mobile details sheet covered the whole screen.** Seen in a screenshot; the Drawer now sizes to its content.
-6. **Mantine 9 API differences** (e.g. `Grid gutter` → `gap`) were caught by the TypeScript compiler.
-7. **Test-suite bugs, fixed rather than skipped:**
+6. **Destination accidentally cleared in the Load dialog.** A recorded E2E run failed once: the dialog had pre-selected the nearest free location, and re-picking that same option *deselected* it (Mantine `Select`'s default), so submit said "Choose a destination". It only showed up when the live map had already refreshed before the dialog opened. Fixed with `allowDeselect={false}`, which is a real UX bug fix, not a test change.
+7. **Mantine 9 API differences** (e.g. `Grid gutter` → `gap`) were caught by the TypeScript compiler.
+8. **Test-suite bugs, fixed rather than skipped:**
    - label selectors that didn't account for the required-field asterisk
    - a generated test password that Django's similarity validator rightly rejected because it resembled the generated username
    - one long user-lifecycle test that needed `test.slow()`

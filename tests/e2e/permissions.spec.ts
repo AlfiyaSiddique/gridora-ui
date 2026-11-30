@@ -9,7 +9,7 @@ test.describe('auditor (read-only)', () => {
 
   test('can inspect pallets but has no stock actions', async ({ page, request }) => {
     const occupied = await Api.as(request, 'auditor').occupiedLocation();
-    await page.goto('/');
+    await page.goto('/floor');
     await cell(page, occupied.code).click();
 
     await expect(page.getByTestId('detail-pallet-number')).toHaveText(occupied.pallet!.pallet_number);

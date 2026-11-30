@@ -64,10 +64,26 @@
 }
 
 .formPanel {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px 16px;
+  padding: 72px 16px 24px;
+}
+
+.backLink {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.homeLink {
+  align-self: flex-start;
+  text-decoration: none;
+  border-radius: var(--mantine-radius-md);
 }
 
 .card {

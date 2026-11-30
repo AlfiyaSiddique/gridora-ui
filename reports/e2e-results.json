@@ -2,11 +2,11 @@
   "config": {
     "argv": [
       "C:\\nvm4w\\nodejs\\node.exe",
-      "<repo>\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\node_modules\\@playwright\\test\\cli.js",
       "test"
     ],
-    "configFile": "<repo>\\playwright.config.ts",
-    "rootDir": "<repo>/tests/e2e",
+    "configFile": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\playwright.config.ts",
+    "rootDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -22,7 +22,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -30,7 +30,7 @@
         },
         "id": "setup",
         "name": "setup",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [],
         "testMatch": [
           "/auth\\.setup\\.ts/"
@@ -38,7 +38,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -46,7 +46,7 @@
         },
         "id": "desktop-chromium",
         "name": "desktop-chromium",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [
           "/mobile\\.spec\\.ts/"
         ],
@@ -56,7 +56,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -64,7 +64,7 @@
         },
         "id": "mobile-chromium",
         "name": "mobile-chromium",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [],
         "testMatch": [
           "/mobile\\.spec\\.ts/"
@@ -76,15 +76,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "setup",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": [],
         "testMatch": {},
         "timeout": 60000,
@@ -100,15 +100,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "desktop-chromium",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": {},
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
@@ -139,15 +139,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "mobile-chromium",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": [],
         "testMatch": {},
         "timeout": 60000,
@@ -231,12 +231,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 13403,
+                  "duration": 15453,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:18:49.961Z",
+                  "startTime": "2026-11-30T20:17:07.773Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -265,12 +265,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9311,
+                  "duration": 8130,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:19:04.454Z",
+                  "startTime": "2026-11-30T20:17:25.148Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -299,12 +299,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9761,
+                  "duration": 9213,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:19:13.885Z",
+                  "startTime": "2026-11-30T20:17:33.522Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -348,12 +348,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8589,
+                      "duration": 26395,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:19:30.814Z",
+                      "startTime": "2026-11-30T20:17:46.190Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -382,12 +382,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6245,
+                      "duration": 3759,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:19:40.262Z",
+                      "startTime": "2026-11-30T20:18:13.086Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -416,12 +416,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9563,
+                      "duration": 7282,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:19:46.599Z",
+                      "startTime": "2026-11-30T20:18:16.918Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -465,12 +465,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 8770,
+                          "duration": 5649,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:19:56.283Z",
+                          "startTime": "2026-11-30T20:18:24.283Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -507,12 +507,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 10467,
+                          "duration": 4817,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:20:05.143Z",
+                          "startTime": "2026-11-30T20:18:29.993Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -549,12 +549,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 8610,
+                          "duration": 6157,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:20:15.797Z",
+                          "startTime": "2026-11-30T20:18:34.865Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -602,12 +602,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 19578,
+                      "duration": 13003,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:20:24.660Z",
+                      "startTime": "2026-11-30T20:18:41.159Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -636,12 +636,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 15501,
+                      "duration": 9476,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:20:44.384Z",
+                      "startTime": "2026-11-30T20:18:54.238Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -653,6 +653,101 @@
               "file": "dashboard.spec.ts",
               "line": 37,
               "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "home.spec.ts",
+      "file": "home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "public home page",
+          "file": "home.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "introduces the product and leads visitors to sign in (no public sign-up)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8255,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T20:19:03.833Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-a036b17502998f05a2fb",
+              "file": "home.spec.ts",
+              "line": 6,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "when already signed in",
+              "file": "home.spec.ts",
+              "line": 23,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "offers a shortcut back into the app",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "desktop-chromium",
+                      "projectName": "desktop-chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5755,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-11-30T20:19:12.144Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d318381359a9b96acb1e-72e5a28120886b3aa522",
+                  "file": "home.spec.ts",
+                  "line": 26,
+                  "column": 5
+                }
+              ]
             }
           ]
         }
@@ -680,12 +775,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 757,
+                  "duration": 446,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:21:22.619Z",
+                  "startTime": "2026-11-30T20:19:33.703Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -722,12 +817,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8873,
+                      "duration": 5871,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:00.151Z",
+                      "startTime": "2026-11-30T20:19:18.046Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -756,12 +851,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6243,
+                      "duration": 5154,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:09.129Z",
+                      "startTime": "2026-11-30T20:19:23.992Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -798,12 +893,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7063,
+                      "duration": 4453,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:15.476Z",
+                      "startTime": "2026-11-30T20:19:29.194Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -849,12 +944,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7349,
+                      "duration": 4397,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:23.534Z",
+                      "startTime": "2026-11-30T20:19:34.238Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -891,12 +986,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6827,
+                      "duration": 5034,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:30.970Z",
+                      "startTime": "2026-11-30T20:19:38.690Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -933,12 +1028,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9708,
+                      "duration": 4039,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:37.879Z",
+                      "startTime": "2026-11-30T20:19:43.788Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -984,12 +1079,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 21714,
+                      "duration": 12981,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:21:47.837Z",
+                      "startTime": "2026-11-30T20:19:48.321Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1018,12 +1113,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 13729,
+                      "duration": 8424,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:22:09.746Z",
+                      "startTime": "2026-11-30T20:20:01.377Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1038,7 +1133,7 @@
             },
             {
               "title": "blocks invalid input in the dialog and shows server conflicts",
-              "ok": true,
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -1051,18 +1146,58 @@
                     {
                       "workerIndex": 1,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 18995,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 23018,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\nExpected substring: \u001b[32m\"already in stock at A2\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\nExpected substring: \u001b[32m\"already in stock at A2\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\u001b[22m\n\n    at C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\stock.spec.ts:84:54",
+                        "location": {
+                          "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\stock.spec.ts",
+                          "column": 54,
+                          "line": 84
+                        },
+                        "snippet": " \u001b[90m 82 |\u001b[39m       \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Load pallet'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m       \u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'load-error'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m`already in stock at ${occupiedBy}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       \u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 86 |\u001b[39m       expect((\u001b[36mawait\u001b[39m api\u001b[33m.\u001b[39mlocation(destination))\u001b[33m.\u001b[39mpallet)\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m     } \u001b[36mfinally\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\stock.spec.ts",
+                            "column": 54,
+                            "line": 84
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\nExpected substring: \u001b[32m\"already in stock at A2\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Load pallet' }).getByTestId('load-error')\u001b[22m\n\n\n  82 |       await dialog.getByRole('button', { name: 'Load pallet' }).click();\n  83 |\n> 84 |       await expect(dialog.getByTestId('load-error')).toContainText(`already in stock at ${occupiedBy}`);\n     |                                                      ^\n  85 |       await expect(dialog).toBeVisible();\n  86 |       expect((await api.location(destination)).pallet).toBeNull();\n  87 |     } finally {\n    at C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\stock.spec.ts:84:54"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:22:23.625Z",
+                      "startTime": "2026-11-30T20:20:09.858Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\stock-stock-operations-tec-d3b93--and-shows-server-conflicts-desktop-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\stock-stock-operations-tec-d3b93--and-shows-server-conflicts-desktop-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\stock-stock-operations-tec-d3b93--and-shows-server-conflicts-desktop-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\stock.spec.ts",
+                        "column": 54,
+                        "line": 84
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
               "id": "f17e7e2a03a524674674-48d35de550d95d927210",
@@ -1093,15 +1228,15 @@
               "projectName": "desktop-chromium",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 32596,
+                  "duration": 25762,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:22:42.856Z",
+                  "startTime": "2026-11-30T20:20:42.198Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1135,15 +1270,15 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 12922,
+                      "duration": 23967,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:23:15.558Z",
+                      "startTime": "2026-11-30T20:21:09.409Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1169,15 +1304,15 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 15070,
+                      "duration": 8577,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:23:28.577Z",
+                      "startTime": "2026-11-30T20:21:33.447Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1220,15 +1355,15 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 33054,
+                      "duration": 29194,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:23:43.801Z",
+                      "startTime": "2026-11-30T20:21:42.208Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1252,7 +1387,7 @@
                     {
                       "type": "slow",
                       "location": {
-                        "file": "<repo>\\tests\\e2e\\users.spec.ts",
+                        "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
                         "line": 44,
                         "column": 10
                       }
@@ -1263,20 +1398,20 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 52817,
+                      "duration": 48820,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:24:16.940Z",
+                      "startTime": "2026-11-30T20:22:11.562Z",
                       "annotations": [
                         {
                           "type": "slow",
                           "location": {
-                            "file": "<repo>\\tests\\e2e\\users.spec.ts",
+                            "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
                             "line": 44,
                             "column": 10
                           }
@@ -1306,15 +1441,15 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9057,
+                      "duration": 4307,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:25:09.869Z",
+                      "startTime": "2026-11-30T20:23:00.613Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1350,15 +1485,15 @@
               "projectName": "mobile-chromium",
               "results": [
                 {
-                  "workerIndex": 2,
+                  "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 22152,
+                  "duration": 14727,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:25:28.010Z",
+                  "startTime": "2026-11-30T20:23:10.298Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1376,11 +1511,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-30T17:18:44.282Z",
-    "duration": 427934.012,
-    "expected": 28,
+    "startTime": "2026-11-30T20:17:00.846Z",
+    "duration": 386185.392,
+    "expected": 29,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }

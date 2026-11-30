@@ -50,7 +50,7 @@ test.describe('role-based navigation', () => {
       test.use({ storageState: storageStatePath(role as keyof typeof expectations) });
 
       test(`${role} sees only permitted areas and actions`, async ({ page }) => {
-        await page.goto('/');
+        await page.goto('/floor');
         const nav = page.getByRole('navigation', { name: 'Main navigation' });
         for (const label of expected.nav) await expect(nav.getByRole('link', { name: label })).toBeVisible();
         for (const label of expected.hidden) await expect(nav.getByRole('link', { name: label })).toHaveCount(0);

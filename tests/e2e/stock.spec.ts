@@ -14,7 +14,7 @@ test.describe('stock operations (technician)', () => {
     let palletId: number | undefined;
 
     try {
-      await page.goto('/');
+      await page.goto('/floor');
       await expectCellState(page, target, 'free');
       await cell(page, target).click();
       await page.getByRole('button', { name: 'Load a pallet here' }).click();
@@ -45,7 +45,7 @@ test.describe('stock operations (technician)', () => {
     const [target] = await api.freeLocations();
     const pallet = await api.load(target);
 
-    await page.goto('/');
+    await page.goto('/floor');
     await cell(page, target).click();
     await page.getByRole('button', { name: 'Unload to A1' }).click();
     const dialog = page.getByRole('dialog', { name: 'Unload pallet' });
@@ -65,7 +65,7 @@ test.describe('stock operations (technician)', () => {
     const existing = await api.load(occupiedBy);
 
     try {
-      await page.goto('/');
+      await page.goto('/floor');
       await page.getByRole('button', { name: 'Load pallet' }).click();
       const dialog = page.getByRole('dialog', { name: 'Load pallet' });
 

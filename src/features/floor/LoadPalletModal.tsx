@@ -152,6 +152,8 @@ export function LoadPalletModal({ opened, onClose, locations, presetLocation, on
               withAsterisk
               data={options}
               searchable
+              // Re-picking the current destination must not clear it (Mantine's default toggles it off).
+              allowDeselect={false}
               nothingFoundMessage="No free location matches"
               leftSection={<IconRoute size={16} />}
               description="Sorted by shuttle distance from A1"

@@ -12,7 +12,7 @@ export function NotFoundPage() {
         <Text c="dimmed" size="sm">
           The page you’re looking for doesn’t exist.
         </Text>
-        <Button component={Link} to="/" variant="light" mt="sm">
+        <Button component={Link} to="/floor" variant="light" mt="sm">
           Back to the floor map
         </Button>
       </Stack>

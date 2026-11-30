@@ -12,8 +12,8 @@ This repository is the **React + TypeScript UI** and holds the primary documenta
 
 | | Link |
 | --- | --- |
-| UI repository (this) | https://github.com/&lt;your-github-user&gt;/gridora-ui <!-- TODO(before submission) --> |
-| API repository | https://github.com/&lt;your-github-user&gt;/gridora-api — [setup README](https://github.com/&lt;your-github-user&gt;/gridora-api#readme) |
+| UI repository (this) | https://github.com/AlfiyaSiddique/gridora-ui| 
+| API repository | https://github.com/AlfiyaSiddique/gridora-api — [setup README](https://github.com/AlfiyaSiddique/gridora-uii#readme) |
 | Hosted UI / login | https://&lt;tbd&gt;.vercel.app/login <!-- TODO --> |
 | Hosted API | https://&lt;tbd&gt;.onrender.com/health/ <!-- TODO --> |
 | Design and decisions | [DESIGN.md](DESIGN.md) |
@@ -23,7 +23,8 @@ This repository is the **React + TypeScript UI** and holds the primary documenta
 
 ## Features
 
-- **Floor map:**
+- **Home page (`/`):** a public landing page with an animated live-floor preview, features, workflow and roles. It has no sign-up: accounts are created by an administrator. Signed-in visitors get an "Open floor map" shortcut.
+- **Floor map (`/floor`):**
   - free locations are green and say "Free"; occupied ones are red with a box icon and the pallet number
   - A1 has amber hazard stripes and says "Transfer"
   - a legend, keyboard navigation and a details panel (a bottom sheet on phones)
@@ -67,7 +68,7 @@ npm install
 npm start          # Vite dev server on $HOST:$PORT (default 127.0.0.1:5173)
 ```
 
-Open http://127.0.0.1:5173 and sign in with a demo account.
+Open http://127.0.0.1:5173 for the home page, or go straight to http://127.0.0.1:5173/login and sign in with a demo account.
 
 ### Environment variables (UI)
 
@@ -98,6 +99,7 @@ npm test                              # = playwright test (non-interactive)
 | Spec | What it proves |
 | --- | --- |
 | `auth.setup.ts` | Each demo role can sign in through the UI. The sessions are saved for the other specs. |
+| `home.spec.ts` | The public home page loads, has no sign-up link, its section links scroll, and Sign in leads to the login page (and back). Signed-in visitors get a shortcut to `/floor`. |
 | `auth.spec.ts` | A wrong password is rejected; signed-out visitors are redirected; logout revokes the token on the server; each role sees exactly its navigation and actions. |
 | `stock.spec.ts` | Load through the dialog (the map, details panel and server all agree, and the pallet survives a reload); unload with confirmation; client validation; a duplicate in-stock pallet number is rejected by the server and shown in the dialog. |
 | `permissions.spec.ts` | The auditor floor is read-only; forbidden pages show an access message; the **API returns 403/401** for every forbidden call and nothing changes. |

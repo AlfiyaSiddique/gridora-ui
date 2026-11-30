@@ -1,0 +1,615 @@
+/* Gridora home page. Same palette as the app: ink shell, indigo brand,
+   green/red/amber reserved for floor states. */
+
+.page {
+  min-height: 100dvh;
+  /* Dark behind the translucent top bar so it blends into the hero. */
+  background: linear-gradient(var(--mantine-color-ink-9) 0 64px, var(--mantine-color-ink-0) 64px);
+}
+
+:global(html) {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(html) {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---- Top bar --------------------------------------------------------------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(16, 24, 40, 0.88);
+  backdrop-filter: saturate(160%) blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.topbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mantine-spacing-md);
+  height: 64px;
+}
+
+.brandLink {
+  text-decoration: none;
+  border-radius: var(--mantine-radius-md);
+}
+
+.brandLink:focus-visible {
+  outline: 2px solid var(--mantine-color-brand-4);
+  outline-offset: 4px;
+}
+
+.topLinks {
+  display: none;
+  gap: 28px;
+}
+
+.topLinks a {
+  color: var(--mantine-color-ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.topLinks a:hover,
+.topLinks a:focus-visible {
+  color: white;
+}
+
+@media (min-width: $mantine-breakpoint-sm) {
+  .topLinks {
+    display: flex;
+  }
+}
+
+/* ---- Hero ------------------------------------------------------------------ */
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: white;
+  padding: 72px 0 120px;
+  background:
+    radial-gradient(ellipse 60% 50% at 15% 0%, rgba(79, 107, 237, 0.38), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 90% 30%, rgba(48, 164, 108, 0.12), transparent 70%),
+    linear-gradient(170deg, var(--mantine-color-ink-9) 0%, var(--mantine-color-ink-8) 100%);
+}
+
+/* Faint blueprint grid behind the hero. */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 30%, transparent 75%);
+  pointer-events: none;
+}
+
+.heroGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .hero {
+    padding: 96px 0 150px;
+  }
+  .heroGrid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+}
+
+.heroCopy > * {
+  animation: riseIn 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.heroCopy > :nth-child(2) {
+  animation-delay: 80ms;
+}
+.heroCopy > :nth-child(3) {
+  animation-delay: 160ms;
+}
+.heroCopy > :nth-child(4) {
+  animation-delay: 240ms;
+}
+.heroCopy > :nth-child(5) {
+  animation-delay: 320ms;
+}
+
+.heroVisual {
+  animation: floatIn 900ms 200ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--mantine-color-ink-1);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.heroTitle {
+  margin-top: 22px;
+  color: white;
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.gradientText {
+  background: linear-gradient(90deg, #8b9cf1, #6ee7b7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.heroLead {
+  margin-top: 20px;
+  max-width: 540px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--mantine-color-ink-2);
+}
+
+.heroNote {
+  margin-top: 16px;
+  color: var(--mantine-color-ink-3);
+}
+
+.ghostButton {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: white;
+}
+
+.ghostButton:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ---- Live floor preview ------------------------------------------------- */
+.preview {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 30px 80px -20px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+}
+
+.previewHeader,
+.previewFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.previewHeader {
+  margin-bottom: 16px;
+}
+
+.previewTitle {
+  font-family: var(--mantine-font-family-monospace);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mantine-color-ink-2);
+}
+
+.livePill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6ee7b7;
+  background: rgba(48, 164, 108, 0.16);
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.6);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  70% {
+    box-shadow: 0 0 0 7px rgba(52, 211, 153, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0);
+  }
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.previewCell {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  padding: 6px;
+  transition:
+    background-color 500ms ease,
+    border-color 500ms ease,
+    transform 300ms ease;
+}
+
+.previewCell[data-state='free'] {
+  background: rgba(48, 164, 108, 0.14);
+  border: 1.5px dashed rgba(52, 211, 153, 0.55);
+}
+
+.previewCell[data-state='occupied'] {
+  background: linear-gradient(160deg, #e5484d, #b4232a);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.previewCell[data-state='transfer'] {
+  background: repeating-linear-gradient(-45deg, #f5b014 0 6px, #ffd977 6px 12px);
+  border-color: #f5b014;
+}
+
+.previewCell[data-changed] {
+  animation: cellPing 900ms ease-out;
+}
+
+@keyframes cellPing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(139, 156, 241, 0.9);
+    transform: scale(1.08);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(139, 156, 241, 0);
+    transform: scale(1);
+  }
+}
+
+.previewCode {
+  font-family: var(--mantine-font-family-monospace);
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.previewCell[data-state='transfer'] .previewCode {
+  color: var(--mantine-color-ink-9);
+}
+
+.previewFooter {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--mantine-color-ink-3);
+}
+
+.countOccupied {
+  color: #ff8a8e;
+  font-variant-numeric: tabular-nums;
+}
+
+.countFree {
+  color: #6ee7b7;
+  font-variant-numeric: tabular-nums;
+}
+
+.previewHint {
+  display: none;
+}
+
+@media (min-width: $mantine-breakpoint-xs) {
+  .previewHint {
+    display: inline;
+  }
+}
+
+/* ---- Stats strip --------------------------------------------------------- */
+.statsWrap {
+  position: relative;
+  margin-top: -64px;
+  z-index: 2;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: white;
+  border-radius: 20px;
+  border: 1px solid var(--mantine-color-gray-2);
+  box-shadow: 0 20px 50px -24px rgba(16, 24, 40, 0.25);
+  overflow: hidden;
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 24px;
+  border-right: 1px solid var(--mantine-color-gray-2);
+  border-bottom: 1px solid var(--mantine-color-gray-2);
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--mantine-color-ink-9);
+}
+
+.statLabel {
+  font-weight: 600;
+  color: var(--mantine-color-ink-7);
+}
+
+.statHint {
+  font-size: 13px;
+  color: var(--mantine-color-dimmed);
+}
+
+/* ---- Sections ------------------------------------------------------------ */
+.section {
+  padding: 96px 0;
+  scroll-margin-top: 64px;
+}
+
+.sectionWhite {
+  background: white;
+}
+
+.sectionHeading {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sectionEyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mantine-color-brand-6);
+}
+
+.sectionTitle {
+  margin-top: 10px;
+  font-size: clamp(28px, 4vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--mantine-color-ink-9);
+}
+
+.sectionLead {
+  margin-top: 14px;
+  font-size: 17px;
+}
+
+.cardTitle {
+  margin: 16px 0 6px;
+  font-size: 18px;
+  color: var(--mantine-color-ink-9);
+}
+
+.featureCard,
+.roleCard {
+  height: 100%;
+  padding: 28px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--mantine-color-gray-2);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.featureCard:hover,
+.roleCard:hover {
+  transform: translateY(-4px);
+  border-color: var(--mantine-color-brand-2);
+  box-shadow: 0 18px 40px -20px rgba(51, 73, 186, 0.35);
+}
+
+/* ---- Steps --------------------------------------------------------------- */
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 56px 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  position: relative;
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  /* Dashed connector running through the step badges. */
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 32px;
+    left: calc(16.66% + 40px);
+    right: calc(16.66% + 40px);
+    border-top: 2px dashed var(--mantine-color-brand-2);
+  }
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.stepBadge {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  color: white;
+  background: linear-gradient(150deg, var(--mantine-color-brand-5), var(--mantine-color-brand-8));
+  box-shadow: 0 12px 28px -10px rgba(51, 73, 186, 0.6);
+}
+
+.stepNumber {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mantine-color-ink-9);
+  background: #f5b014;
+  border: 2px solid white;
+}
+
+/* ---- Roles --------------------------------------------------------------- */
+.roleCard {
+  border-top: 4px solid;
+}
+
+.checkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--mantine-color-ink-7);
+}
+
+.checkList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.checkIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--mantine-color-green-6);
+}
+
+/* ---- CTA + footer -------------------------------------------------------- */
+.cta {
+  padding: 96px 0;
+  color: white;
+  background:
+    radial-gradient(ellipse 50% 80% at 50% 0%, rgba(79, 107, 237, 0.35), transparent 70%),
+    var(--mantine-color-ink-9);
+}
+
+.ctaTitle {
+  color: white;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.015em;
+}
+
+.ctaText {
+  margin-top: 12px;
+  font-size: 17px;
+  color: var(--mantine-color-ink-2);
+}
+
+.footer {
+  padding: 28px 0;
+  background: var(--mantine-color-ink-9);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footerInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* ---- Scroll reveal ------------------------------------------------------- */
+.reveal {
+  height: 100%;
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 600ms ease,
+    transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.reveal[data-visible] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroCopy > *,
+  .heroVisual,
+  .liveDot,
+  .previewCell[data-changed] {
+    animation: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .featureCard,
+  .roleCard,
+  .previewCell {
+    transition: none;
+  }
+}

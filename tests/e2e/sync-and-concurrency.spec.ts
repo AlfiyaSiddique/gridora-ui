@@ -16,11 +16,11 @@ test('changes made in another session appear within five seconds', async ({ brow
   try {
     const techPage = await technician.newPage();
     const auditPage = await auditor.newPage();
-    await auditPage.goto('/');
+    await auditPage.goto('/floor');
     await expectCellState(auditPage, target, 'free');
 
     // Technician loads through the UI in their own session...
-    await techPage.goto('/');
+    await techPage.goto('/floor');
     await cell(techPage, target).click();
     await techPage.getByRole('button', { name: 'Load a pallet here' }).click();
     const pallet = uniquePallet();
@@ -52,7 +52,7 @@ test.describe('conflicting operations', () => {
     const [target] = await technicianApi.freeLocations();
     const pallet = await technicianApi.load(target);
 
-    await page.goto('/');
+    await page.goto('/floor');
     await cell(page, target).click();
     await page.getByRole('button', { name: 'Unload to A1' }).click();
     const dialog = page.getByRole('dialog', { name: 'Unload pallet' });
@@ -73,7 +73,7 @@ test.describe('conflicting operations', () => {
     let winner: number | undefined;
 
     try {
-      await page.goto('/');
+      await page.goto('/floor');
       await cell(page, target).click();
       await page.getByRole('button', { name: 'Load a pallet here' }).click();
       const dialog = await fillLoadForm(page, uniquePallet());

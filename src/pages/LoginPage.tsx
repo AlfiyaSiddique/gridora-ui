@@ -1,9 +1,9 @@
-import { Alert, Box, Button, Paper, PasswordInput, Stack, Text, TextInput, Title } from '@mantine/core';
+import { Alert, Anchor, Box, Button, Paper, PasswordInput, Stack, Text, TextInput, Title } from '@mantine/core';
 import { useForm } from '@mantine/form';
 import { useState } from 'react';
-import { Navigate, useLocation, useNavigate } from 'react-router';
+import { Link, Navigate, useLocation, useNavigate } from 'react-router';
 
-import { IconAlertCircle, IconInfoCircle } from '../components/icons';
+import { IconAlertCircle, IconArrowLeft, IconInfoCircle } from '../components/icons';
 import { isApiError } from '../api/client';
 import { useAuth } from '../auth/AuthProvider';
 import { Logo, LogoMark } from '../components/Logo';
@@ -23,7 +23,7 @@ export function LoginPage() {
     },
   });
 
-  const target = (location.state as { from?: string } | null)?.from ?? '/';
+  const target = (location.state as { from?: string } | null)?.from ?? '/floor';
   if (status === 'authenticated') return <Navigate to={target} replace />;
 
   const handleSubmit = form.onSubmit(async ({ username, password }) => {
@@ -41,9 +41,11 @@ export function LoginPage() {
 
   return (
     <div className={classes.page}>
-      <aside className={classes.brandPanel} aria-hidden="true">
-        <Logo inverted />
-        <div>
+      <aside className={classes.brandPanel}>
+        <Link to="/" aria-label="Gridora home" className={classes.homeLink}>
+          <Logo inverted />
+        </Link>
+        <div aria-hidden="true">
           <div className={classes.miniGrid}>
             {Array.from({ length: 25 }, (_, i) => (
               <span key={i} className={classes.miniCell} data-kind={i === 0 ? 'transfer' : [3, 6, 7, 12, 16, 18, 19, 22].includes(i) ? 'occupied' : 'free'} />
@@ -64,6 +66,9 @@ export function LoginPage() {
       </aside>
 
       <main className={classes.formPanel}>
+        <Anchor component={Link} to="/" size="sm" c="dimmed" className={classes.backLink}>
+          <IconArrowLeft size={16} /> Back to home
+        </Anchor>
         <Paper className={classes.card} p={{ base: 'lg', sm: 36 }} radius="lg" withBorder>
           <Box hiddenFrom="md" mb="lg">
             <LogoMark size={36} />
@@ -94,6 +99,9 @@ export function LoginPage() {
               </Button>
             </Stack>
           </form>
+          <Text size="xs" c="dimmed" ta="center" mt="lg">
+            No account? Accounts are created by an administrator.
+          </Text>
         </Paper>
       </main>
     </div>

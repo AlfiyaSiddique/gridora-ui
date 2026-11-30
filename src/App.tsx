@@ -14,6 +14,7 @@ import { FloorPage } from './features/floor/FloorPage';
 import { ShuttlePage } from './features/shuttle/ShuttlePage';
 import { UsersPage } from './features/users/UsersPage';
 import { AppLayout } from './layout/AppLayout';
+import { HomePage } from './pages/home/HomePage';
 import { LoginPage } from './pages/LoginPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { theme } from './theme';
@@ -50,7 +51,10 @@ export function App() {
           <BrowserRouter>
             <AuthProvider>
               <Routes>
+                {/* Public pages */}
+                <Route path="/" element={<HomePage />} />
                 <Route path="/login" element={<LoginPage />} />
+                {/* Signed-in application */}
                 <Route
                   element={
                     <RequireAuth>
@@ -58,7 +62,7 @@ export function App() {
                     </RequireAuth>
                   }
                 >
-                  <Route index element={<FloorPage />} />
+                  <Route path="floor" element={<FloorPage />} />
                   <Route path="shuttle" element={<ShuttlePage />} />
                   <Route
                     path="dashboard"
