@@ -1,79 +1,35 @@
 
 Running 30 tests using 1 worker
 
-  ok  1 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as admin (9.0s)
-  ok  2 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as auditor (8.1s)
-  ok  3 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as technician (7.4s)
-  ok  4 [desktop-chromium] › tests\e2e\auth.spec.ts:8:3 › authentication › rejects a wrong password without signing in (6.2s)
-  ok  5 [desktop-chromium] › tests\e2e\auth.spec.ts:17:3 › authentication › sends signed-out visitors to the login page (5.8s)
-  ok  6 [desktop-chromium] › tests\e2e\auth.spec.ts:23:3 › authentication › sign out revokes the session token on the server (12.8s)
-  ok  7 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › admin › admin sees only permitted areas and actions (7.1s)
-  ok  8 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › auditor › auditor sees only permitted areas and actions (4.5s)
-  ok  9 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › technician › technician sees only permitted areas and actions (4.4s)
-  ok 10 [desktop-chromium] › tests\e2e\dashboard.spec.ts:10:3 › audit dashboard › current counts match the live floor and history covers seven days (9.7s)
-  ok 11 [desktop-chromium] › tests\e2e\dashboard.spec.ts:37:3 › audit dashboard › a new load shows up in today’s history and the movement ledger (11.6s)
-  ok 12 [desktop-chromium] › tests\e2e\home.spec.ts:6:3 › public home page › introduces the product and leads visitors to sign in (no public sign-up) (8.1s)
-  ok 13 [desktop-chromium] › tests\e2e\home.spec.ts:26:5 › public home page › when already signed in › offers a shortcut back into the app (6.1s)
-  ok 14 [desktop-chromium] › tests\e2e\permissions.spec.ts:10:3 › auditor (read-only) › can inspect pallets but has no stock actions (7.2s)
-  ok 15 [desktop-chromium] › tests\e2e\permissions.spec.ts:20:3 › auditor (read-only) › is shown an access message for user administration (6.2s)
-  ok 16 [desktop-chromium] › tests\e2e\permissions.spec.ts:29:3 › technician › cannot open the audit dashboard (5.0s)
-  ok 17 [desktop-chromium] › tests\e2e\permissions.spec.ts:35:1 › the API enforces roles even when the UI is bypassed (546ms)
-  ok 18 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as admin › admin sees the stored shuttle identifier, status and battery (5.0s)
-  ok 19 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as auditor › auditor sees the stored shuttle identifier, status and battery (6.9s)
-  ok 20 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as technician › technician sees the stored shuttle identifier, status and battery (4.8s)
-  ok 21 [desktop-chromium] › tests\e2e\stock.spec.ts:10:3 › stock operations (technician) › loads a pallet into a chosen free location and persists it (14.0s)
-  ok 22 [desktop-chromium] › tests\e2e\stock.spec.ts:43:3 › stock operations (technician) › unloads a pallet after confirmation and frees its location (7.3s)
-  ok 23 [desktop-chromium] › tests\e2e\stock.spec.ts:62:3 › stock operations (technician) › blocks invalid input in the dialog and shows server conflicts (12.0s)
-  ok 24 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:9:1 › changes made in another session appear within five seconds (37.1s)
-  ok 25 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:49:3 › conflicting operations › a stale unload is rejected instead of affecting another pallet (13.0s)
-  ok 26 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:70:3 › conflicting operations › loading into a location that was just filled is rejected (16.9s)
-  x  27 [desktop-chromium] › tests\e2e\users.spec.ts:10:3 › user administration (admin) › admin creates a technician who can sign in, then changes their role (35.6s)
-  ok 28 [desktop-chromium] › tests\e2e\users.spec.ts:43:3 › user administration (admin) › password reset and access removal end existing sessions (51.9s)
-  ok 29 [desktop-chromium] › tests\e2e\users.spec.ts:86:3 › user administration (admin) › administrator accounts are locked from in-app changes (10.3s)
-  ok 30 [mobile-chromium] › tests\e2e\mobile.spec.ts:10:1 › the floor map works on a phone-sized screen (11.3s)
+  ok  1 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as admin (7.9s)
+  ok  2 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as auditor (6.1s)
+  ok  3 [setup] › tests\e2e\auth.setup.ts:11:3 › sign in as technician (6.1s)
+  ok  4 [desktop-chromium] › tests\e2e\auth.spec.ts:8:3 › authentication › rejects a wrong password without signing in (10.5s)
+  ok  5 [desktop-chromium] › tests\e2e\auth.spec.ts:17:3 › authentication › sends signed-out visitors to the login page (6.2s)
+  ok  6 [desktop-chromium] › tests\e2e\auth.spec.ts:23:3 › authentication › sign out revokes the session token on the server (11.2s)
+  ok  7 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › admin › admin sees only permitted areas and actions (6.0s)
+  ok  8 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › auditor › auditor sees only permitted areas and actions (5.0s)
+  ok  9 [desktop-chromium] › tests\e2e\auth.spec.ts:52:7 › role-based navigation › technician › technician sees only permitted areas and actions (5.6s)
+  ok 10 [desktop-chromium] › tests\e2e\dashboard.spec.ts:10:3 › audit dashboard › current counts match the live floor and history covers seven days (10.0s)
+  ok 11 [desktop-chromium] › tests\e2e\dashboard.spec.ts:37:3 › audit dashboard › a new load shows up in today’s history and the movement ledger (16.7s)
+  ok 12 [desktop-chromium] › tests\e2e\home.spec.ts:6:3 › public home page › introduces the product and leads visitors to sign in (no public sign-up) (8.6s)
+  ok 13 [desktop-chromium] › tests\e2e\home.spec.ts:26:5 › public home page › when already signed in › offers a shortcut back into the app (11.2s)
+  ok 14 [desktop-chromium] › tests\e2e\permissions.spec.ts:10:3 › auditor (read-only) › can inspect pallets but has no stock actions (5.8s)
+  ok 15 [desktop-chromium] › tests\e2e\permissions.spec.ts:20:3 › auditor (read-only) › is shown an access message for user administration (4.3s)
+  ok 16 [desktop-chromium] › tests\e2e\permissions.spec.ts:29:3 › technician › cannot open the audit dashboard (5.2s)
+  ok 17 [desktop-chromium] › tests\e2e\permissions.spec.ts:35:1 › the API enforces roles even when the UI is bypassed (634ms)
+  ok 18 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as admin › admin sees the stored shuttle identifier, status and battery (4.9s)
+  ok 19 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as auditor › auditor sees the stored shuttle identifier, status and battery (4.6s)
+  ok 20 [desktop-chromium] › tests\e2e\shuttle.spec.ts:19:5 › shuttle page as technician › technician sees the stored shuttle identifier, status and battery (4.1s)
+  ok 21 [desktop-chromium] › tests\e2e\stock.spec.ts:10:3 › stock operations (technician) › loads a pallet into a chosen free location and persists it (15.3s)
+  ok 22 [desktop-chromium] › tests\e2e\stock.spec.ts:43:3 › stock operations (technician) › unloads a pallet after confirmation and frees its location (8.4s)
+  ok 23 [desktop-chromium] › tests\e2e\stock.spec.ts:62:3 › stock operations (technician) › blocks invalid input in the dialog and shows server conflicts (19.4s)
+  ok 24 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:9:1 › changes made in another session appear within five seconds (22.5s)
+  ok 25 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:49:3 › conflicting operations › a stale unload is rejected instead of affecting another pallet (8.7s)
+  ok 26 [desktop-chromium] › tests\e2e\sync-and-concurrency.spec.ts:70:3 › conflicting operations › loading into a location that was just filled is rejected (9.9s)
+  ok 27 [desktop-chromium] › tests\e2e\users.spec.ts:10:3 › user administration (admin) › admin creates a technician who can sign in, then changes their role (24.9s)
+  ok 28 [desktop-chromium] › tests\e2e\users.spec.ts:44:3 › user administration (admin) › password reset and access removal end existing sessions (34.1s)
+  ok 29 [desktop-chromium] › tests\e2e\users.spec.ts:87:3 › user administration (admin) › administrator accounts are locked from in-app changes (5.2s)
+  ok 30 [mobile-chromium] › tests\e2e\mobile.spec.ts:10:1 › the floor map works on a phone-sized screen (10.9s)
 
-
-  1) [desktop-chromium] › tests\e2e\users.spec.ts:10:3 › user administration (admin) › admin creates a technician who can sign in, then changes their role 
-
-    Error: expect(locator).toBeVisible() failed
-
-    Locator: getByRole('button', { name: 'Load pallet' })
-    Expected: visible
-    Timeout: 10000ms
-    Error: element(s) not found
-
-    Call log:
-      - Expect "toBeVisible" getByRole('button', { name: 'Load pallet' }) with timeout 10000ms
-      - waiting for getByRole('button', { name: 'Load pallet' })
-
-
-      27 |       const userPage = await userContext.newPage();
-      28 |       await signIn(userPage, username, password);
-    > 29 |       await expect(userPage.getByRole('button', { name: 'Load pallet' })).toBeVisible();
-         |                                                                           ^
-      30 |
-      31 |       // Promote to auditor: the open session loses stock actions and gains the dashboard.
-      32 |       await row.getByLabel(`Role for ${username}`).click();
-        at C:\Users\91915\OneDrive\Desktop\Home\InternshipsJobs\IITB\gridora\frontend\tests\e2e\users.spec.ts:29:75
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    test-results\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
-    test-results\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\test-failed-2.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: test-results\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    test-results\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\trace.zip
-    Usage:
-
-        npx playwright show-trace test-results\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-  1 failed
-    [desktop-chromium] › tests\e2e\users.spec.ts:10:3 › user administration (admin) › admin creates a technician who can sign in, then changes their role 
-  29 passed (6.3m)
+  30 passed (5.4m)

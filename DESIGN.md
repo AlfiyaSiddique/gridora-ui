@@ -1,6 +1,6 @@
 # Gridora — Design
 
-This document explains how I interpreted the brief, how the system is built, and the decisions, trade-offs and limitations behind it. Setup instructions are in [README.md](README.md) and the [API README](https://github.com/<your-github-user>/gridora-api#readme).
+This document explains how I interpreted the brief, how the system is built, and the decisions, trade-offs and limitations behind it. Setup instructions are in [README.md](README.md) and the [API README](https://github.com/AlfiyaSiddique/gridora-api#readme).
 
 ## 1. Interpretation of the brief
 
@@ -104,7 +104,7 @@ Smaller touches: a public home page (`/`) with an animated, decorative floor pre
   - user administration
   - history derivation
   - seed idempotency
-- **End-to-end (Playwright, 28 tests, Chromium):** runs against the real UI and API, with no mocks. It covers:
+- **End-to-end (Playwright, 30 tests, Chromium):** runs against the real UI and API, with no mocks. It covers:
   - login failure, redirects and logout revocation
   - role navigation
   - load (with persistence across reload), unload, and client and server validation
@@ -115,6 +115,7 @@ Smaller touches: a public home page (`/`) with an animated, decorative floor pre
   - the full user lifecycle (create, sign in, role change, password reset and deactivation revoking open sessions)
   - shuttle values for every role
   - a phone viewport
+  - the public home page (no sign-up link, sign-in round trip, signed-in shortcut)
 
   Tests create their own uniquely named data, pick free locations at runtime and clean up after themselves, so they can be re-run against the same database. Results are in the README.
 

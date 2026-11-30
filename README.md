@@ -12,10 +12,11 @@ This repository is the **React + TypeScript UI** and holds the primary documenta
 
 | | Link |
 | --- | --- |
-| UI repository (this) | https://github.com/AlfiyaSiddique/gridora-ui| 
-| API repository | https://github.com/AlfiyaSiddique/gridora-api — [setup README](https://github.com/AlfiyaSiddique/gridora-uii#readme) |
-| Hosted UI / login | https://&lt;tbd&gt;.vercel.app/login <!-- TODO --> |
-| Hosted API | https://&lt;tbd&gt;.onrender.com/health/ <!-- TODO --> |
+| UI repository (this) | https://github.com/AlfiyaSiddique/gridora-ui |
+| API repository | https://github.com/AlfiyaSiddique/gridora-api — [setup README](https://github.com/AlfiyaSiddique/gridora-api#readme) |
+| Hosted UI | https://gridora-ui.vercel.app |
+| Browser login | https://gridora-ui.vercel.app/login |
+| Hosted API (base URL) | https://gridora-api-hdj1.onrender.com — health check: https://gridora-api-hdj1.onrender.com/health/ |
 | Design and decisions | [DESIGN.md](DESIGN.md) |
 | AI usage | [AI_USAGE.md](AI_USAGE.md) |
 
@@ -48,7 +49,7 @@ This repository is the **React + TypeScript UI** and holds the primary documenta
 
 ## Run locally
 
-Start the API first (full details in the [API README](https://github.com/&lt;your-github-user&gt;/gridora-api#readme)):
+Start the API first (full details in the [API README](https://github.com/AlfiyaSiddique/gridora-api#readme)):
 
 ```bash
 # in the API repository
@@ -111,16 +112,16 @@ npm test                              # = playwright test (non-interactive)
 
 #### Recorded results
 
-The latest recorded run was on 30 Nov 2026, on Windows 11 with Node 20.19.0, Python 3.12.8 and Chromium (Playwright 1.65). It used a **fresh SQLite database** prepared with `migrate --noinput` and then `seed_demo`. The API ran with `runserver --noreload` on port 8001 and the UI with `npm start` on port 5174:
+The latest recorded run was on the submitted code (1 Dec 2026, IST), on Windows 11 with Node 20.19.0, Python 3.12.8 and Chromium (Playwright 1.65). It used a **fresh SQLite database** prepared with `migrate --noinput` and then `seed_demo` (run twice). The API ran with `runserver --noreload` on port 8001 and the UI with the Vite dev server that `npm start` runs, on port 5174 (`HOST`/`PORT` and `API_BASE_URL` from the environment; `--bypass-lock` was added only because a second dev server for the same project was already running on 5173):
 
 ```
 UI_BASE_URL=http://127.0.0.1:5174 API_BASE_URL=http://127.0.0.1:8001 \
 PLAYWRIGHT_JSON_OUTPUT_FILE=reports/e2e-results.json npm test
-→ 28 passed (7.1m), exit code 0  — 0 failed, 0 skipped, 0 flaky
+→ 30 passed (6.2m), exit code 0  — 0 failed, 0 skipped, 0 flaky
 ```
 
 - Committed artifacts: [`reports/e2e-results.json`](reports/e2e-results.json) (full JSON report) and [`reports/e2e-run.log`](reports/e2e-run.log). The only edit made to them was replacing local absolute paths with `<repo>`.
-- **Repeatability:** immediately re-running the suite against the **same** database (no reset) also gave 28 passed, exit code 0 (7.7m). See [`reports/e2e-repeat-results.json`](reports/e2e-repeat-results.json) and [`reports/e2e-repeat-run.log`](reports/e2e-repeat-run.log).
+- **Repeatability:** immediately re-running the suite against the **same** database (no reset) also gave 30 passed, exit code 0 (5.4m). See [`reports/e2e-repeat-results.json`](reports/e2e-repeat-results.json) and [`reports/e2e-repeat-run.log`](reports/e2e-repeat-run.log).
 - Failures found and fixed during development are listed in [AI_USAGE.md](AI_USAGE.md).
 
 ### Static checks and API tests
