@@ -20,7 +20,10 @@ export default defineConfig({
   retries: 0,
   forbidOnly: Boolean(process.env.CI),
   timeout: 60_000,
-  expect: { timeout: 10_000 },
+  // Generous default: the evaluator runs the Vite dev server, where a cold page load in a new
+  // browser context plus an Argon2 sign-in can take several seconds on a busy machine.
+  // Time-critical checks (the 5 s sync requirement) pass their own explicit timeout.
+  expect: { timeout: 15_000 },
   reporter: [
     ['list'],
     ['json', { outputFile: process.env.PLAYWRIGHT_JSON_OUTPUT_FILE || 'test-results/e2e-results.json' }],

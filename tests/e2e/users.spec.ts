@@ -8,6 +8,7 @@ test.use({ storageState: storageStatePath('admin') });
 
 test.describe('user administration (admin)', () => {
   test('admin creates a technician who can sign in, then changes their role', async ({ page, browser }) => {
+    test.slow(); // signs in a second user in a fresh browser context
     const username = uniqueName('e2e_tech');
     const password = strongPassword();
 

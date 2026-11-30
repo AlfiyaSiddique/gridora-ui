@@ -2,11 +2,11 @@
   "config": {
     "argv": [
       "C:\\nvm4w\\nodejs\\node.exe",
-      "<repo>\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\node_modules\\@playwright\\test\\cli.js",
       "test"
     ],
-    "configFile": "<repo>\\playwright.config.ts",
-    "rootDir": "<repo>/tests/e2e",
+    "configFile": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\playwright.config.ts",
+    "rootDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -22,7 +22,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -30,7 +30,7 @@
         },
         "id": "setup",
         "name": "setup",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [],
         "testMatch": [
           "/auth\\.setup\\.ts/"
@@ -38,7 +38,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -46,7 +46,7 @@
         },
         "id": "desktop-chromium",
         "name": "desktop-chromium",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [
           "/mobile\\.spec\\.ts/"
         ],
@@ -56,7 +56,7 @@
         "timeout": 60000
       },
       {
-        "outputDir": "<repo>/test-results",
+        "outputDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -64,7 +64,7 @@
         },
         "id": "mobile-chromium",
         "name": "mobile-chromium",
-        "testDir": "<repo>/tests/e2e",
+        "testDir": "C:/Users/91915/OneDrive/Desktop/Home/InternshipsJobs/IITB/gridora/frontend/tests/e2e",
         "testIgnore": [],
         "testMatch": [
           "/mobile\\.spec\\.ts/"
@@ -76,15 +76,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "setup",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": [],
         "testMatch": {},
         "timeout": 60000,
@@ -100,15 +100,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "desktop-chromium",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": {},
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
@@ -139,15 +139,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "<repo>\\test-results",
+        "outputDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "mobile-chromium",
-        "testDir": "<repo>\\tests\\e2e",
-        "snapshotDir": "<repo>\\tests\\e2e",
+        "testDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
+        "snapshotDir": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e",
         "testIgnore": [],
         "testMatch": {},
         "timeout": 60000,
@@ -231,12 +231,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 17623,
+                  "duration": 8964,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:28:40.135Z",
+                  "startTime": "2026-11-30T20:36:56.851Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -265,12 +265,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6892,
+                  "duration": 8087,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:28:59.145Z",
+                  "startTime": "2026-11-30T20:37:06.972Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -299,12 +299,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7371,
+                  "duration": 7374,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:29:06.125Z",
+                  "startTime": "2026-11-30T20:37:15.145Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -348,12 +348,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8560,
+                      "duration": 6186,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:29:19.706Z",
+                      "startTime": "2026-11-30T20:37:26.007Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -382,12 +382,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6688,
+                      "duration": 5809,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:29:29.456Z",
+                      "startTime": "2026-11-30T20:37:32.631Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -416,12 +416,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 10234,
+                      "duration": 12807,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:29:36.277Z",
+                      "startTime": "2026-11-30T20:37:38.486Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -465,12 +465,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 7792,
+                          "duration": 7069,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:29:46.631Z",
+                          "startTime": "2026-11-30T20:37:51.349Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -507,12 +507,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 7548,
+                          "duration": 4536,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:29:54.521Z",
+                          "startTime": "2026-11-30T20:37:58.524Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -549,12 +549,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 8087,
+                          "duration": 4376,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-11-30T17:30:02.166Z",
+                          "startTime": "2026-11-30T20:38:03.123Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -602,12 +602,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 17934,
+                      "duration": 9662,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:30:10.471Z",
+                      "startTime": "2026-11-30T20:38:07.618Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -636,12 +636,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 15085,
+                      "duration": 11561,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:30:28.543Z",
+                      "startTime": "2026-11-30T20:38:17.328Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -653,6 +653,101 @@
               "file": "dashboard.spec.ts",
               "line": 37,
               "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "home.spec.ts",
+      "file": "home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "public home page",
+          "file": "home.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "introduces the product and leads visitors to sign in (no public sign-up)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chromium",
+                  "projectName": "desktop-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8125,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T20:38:29.035Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-a036b17502998f05a2fb",
+              "file": "home.spec.ts",
+              "line": 6,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "when already signed in",
+              "file": "home.spec.ts",
+              "line": 23,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "offers a shortcut back into the app",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "desktop-chromium",
+                      "projectName": "desktop-chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6108,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-11-30T20:38:37.258Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d318381359a9b96acb1e-72e5a28120886b3aa522",
+                  "file": "home.spec.ts",
+                  "line": 26,
+                  "column": 5
+                }
+              ]
             }
           ]
         }
@@ -680,12 +775,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 990,
+                  "duration": 546,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:31:05.488Z",
+                  "startTime": "2026-11-30T20:39:02.180Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -722,12 +817,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 9016,
+                      "duration": 7208,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:30:43.832Z",
+                      "startTime": "2026-11-30T20:38:43.524Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -756,12 +851,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6181,
+                      "duration": 6176,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:30:53.008Z",
+                      "startTime": "2026-11-30T20:38:50.817Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -798,12 +893,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6039,
+                      "duration": 5047,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:30:59.328Z",
+                      "startTime": "2026-11-30T20:38:57.071Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -849,12 +944,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6064,
+                      "duration": 5003,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:31:06.817Z",
+                      "startTime": "2026-11-30T20:39:02.837Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -891,12 +986,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 6272,
+                      "duration": 6868,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:31:12.968Z",
+                      "startTime": "2026-11-30T20:39:07.915Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -933,12 +1028,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7512,
+                      "duration": 4792,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:31:19.345Z",
+                      "startTime": "2026-11-30T20:39:14.853Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -984,12 +1079,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 20347,
+                      "duration": 13978,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:31:27.076Z",
+                      "startTime": "2026-11-30T20:39:19.792Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1018,12 +1113,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 12979,
+                      "duration": 7337,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:31:47.568Z",
+                      "startTime": "2026-11-30T20:39:33.831Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1052,12 +1147,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 17388,
+                      "duration": 11986,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:32:00.672Z",
+                      "startTime": "2026-11-30T20:39:41.214Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1096,12 +1191,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 27671,
+                  "duration": 37092,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:32:18.228Z",
+                  "startTime": "2026-11-30T20:39:53.444Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1138,12 +1233,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 11039,
+                      "duration": 12991,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:32:45.987Z",
+                      "startTime": "2026-11-30T20:40:30.631Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1172,12 +1267,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 17436,
+                      "duration": 16908,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:32:57.122Z",
+                      "startTime": "2026-11-30T20:40:43.723Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1209,7 +1304,7 @@
           "specs": [
             {
               "title": "admin creates a technician who can sign in, then changes their role",
-              "ok": true,
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -1222,18 +1317,63 @@
                     {
                       "workerIndex": 1,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 42015,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 35563,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Load pallet' })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Load pallet' }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Load pallet' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Load pallet' })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Load pallet' }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Load pallet' })\u001b[22m\n\n    at C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts:29:75",
+                        "location": {
+                          "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
+                          "column": 75,
+                          "line": 29
+                        },
+                        "snippet": " \u001b[90m 27 |\u001b[39m       \u001b[36mconst\u001b[39m userPage \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m userContext\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m signIn(userPage\u001b[33m,\u001b[39m username\u001b[33m,\u001b[39m password)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m expect(userPage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Load pallet'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m       \u001b[90m// Promote to auditor: the open session loses stock actions and gains the dashboard.\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m row\u001b[33m.\u001b[39mgetByLabel(\u001b[32m`Role for ${username}`\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
+                            "column": 75,
+                            "line": 29
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Load pallet' })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Load pallet' }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Load pallet' })\u001b[22m\n\n\n  27 |       const userPage = await userContext.newPage();\n  28 |       await signIn(userPage, username, password);\n> 29 |       await expect(userPage.getByRole('button', { name: 'Load pallet' })).toBeVisible();\n     |                                                                           ^\n  30 |\n  31 |       // Promote to auditor: the open session loses stock actions and gains the dashboard.\n  32 |       await row.getByLabel(`Role for ${username}`).click();\n    at C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts:29:75"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:33:14.774Z",
+                      "startTime": "2026-11-30T20:41:00.809Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\\test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\test-results\\users-user-administration--0376e--in-then-changes-their-role-desktop-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
+                        "column": 75,
+                        "line": 29
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
               "id": "7d08affc2ce055c80dfd-28a2dc5f0c426ab75d61",
@@ -1252,7 +1392,7 @@
                     {
                       "type": "slow",
                       "location": {
-                        "file": "<repo>\\tests\\e2e\\users.spec.ts",
+                        "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
                         "line": 44,
                         "column": 10
                       }
@@ -1263,20 +1403,20 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 67644,
+                      "duration": 51905,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:33:56.912Z",
+                      "startTime": "2026-11-30T20:41:46.683Z",
                       "annotations": [
                         {
                           "type": "slow",
                           "location": {
-                            "file": "<repo>\\tests\\e2e\\users.spec.ts",
+                            "file": "C:\\Users\\91915\\OneDrive\\Desktop\\Home\\InternshipsJobs\\IITB\\gridora\\frontend\\tests\\e2e\\users.spec.ts",
                             "line": 44,
                             "column": 10
                           }
@@ -1306,15 +1446,15 @@
                   "projectName": "desktop-chromium",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 14007,
+                      "duration": 10260,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-30T17:35:04.740Z",
+                      "startTime": "2026-11-30T20:42:39.296Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1350,15 +1490,15 @@
               "projectName": "mobile-chromium",
               "results": [
                 {
-                  "workerIndex": 2,
+                  "workerIndex": 3,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 28533,
+                  "duration": 11255,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-30T17:35:45.823Z",
+                  "startTime": "2026-11-30T20:42:55.855Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1376,11 +1516,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-30T17:28:35.515Z",
-    "duration": 461431.32800000004,
-    "expected": 28,
+    "startTime": "2026-11-30T20:36:49.384Z",
+    "duration": 379198.102,
+    "expected": 29,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }
