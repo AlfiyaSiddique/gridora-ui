@@ -1,0 +1,77 @@
+.page {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--mantine-color-ink-0);
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .page {
+    grid-template-columns: minmax(380px, 5fr) 6fr;
+  }
+}
+
+.brandPanel {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px 48px;
+  color: white;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(79, 107, 237, 0.35), transparent 55%),
+    linear-gradient(160deg, var(--mantine-color-ink-9), var(--mantine-color-ink-8));
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .brandPanel {
+    display: flex;
+  }
+}
+
+.miniGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 44px);
+  gap: 8px;
+}
+
+.miniCell {
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(48, 164, 108, 0.22);
+  animation: rise 600ms ease-out both;
+}
+
+.miniCell[data-kind='occupied'] {
+  background: rgba(229, 72, 77, 0.75);
+}
+
+.miniCell[data-kind='transfer'] {
+  background: repeating-linear-gradient(-45deg, #f5b014 0 6px, #1d2939 6px 12px);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .miniCell {
+    animation: none;
+  }
+}
+
+.formPanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--mantine-shadow-md);
+}

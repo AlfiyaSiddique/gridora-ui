@@ -1,0 +1,53 @@
+# AI usage
+
+## Tools
+
+- **Claude Code** (Anthropic; Claude Opus model) running in the VS Code extension, used as a coding agent with terminal access on my machine.
+- No other AI tools were used. Libraries are listed in `package.json` and `requirements.txt`. No templates or other applicants' work were used.
+
+## How AI was used
+
+| Task | What the agent did | What I did |
+| --- | --- | --- |
+| Requirements analysis and plan | Turned the brief into a phased plan, requirements checklist, data model and API design | Chose the hosting stack (Render + Neon + Vercel), approved the plan, set scope priorities |
+| Backend | Wrote the Django/DRF models, services, permissions, seed command and 33 API tests | Reviewed the code and decisions (see below) |
+| Frontend | Wrote the React/TypeScript UI with Mantine and TanStack Query | Reviewed the UI on desktop and mobile |
+| Playwright suite | Designed and wrote the E2E specs and ran them against the real servers | Reviewed the scenarios and recorded results |
+| Documentation | Drafted README, DESIGN, AI_USAGE and the API README | Edited for accuracy |
+
+## How outputs were checked
+
+Nothing was accepted on the basis that it "looked right". Every claim in the docs is backed by a command that was actually run:
+
+- **API:** `python manage.py test`: 33 tests passing (business rules, DB constraints, the permission matrix, user administration, history, seed idempotency).
+- **Fresh-database rehearsal of the evaluator flow:** new `SQLITE_PATH`, `migrate --noinput`, `seed_demo` run **twice** (to check idempotency), `runserver --noreload` on a non-default port, the UI on non-default `HOST`/`PORT` with `API_BASE_URL`, then `npm test` with `PLAYWRIGHT_JSON_OUTPUT_FILE`. Result: 28/28 passed, exit code 0; the JSON stats were checked (`expected: 28, unexpected: 0, skipped: 0, flaky: 0`).
+- **Report hygiene:** the committed report and log were scanned to confirm no passwords appear in them.
+- **Static checks:** `tsc -b` and ESLint are clean.
+- **Visual review:** screenshots of every page at 1440 px and on a Pixel 7 viewport, inspected for layout and state problems.
+
+## Concrete problems found and corrected
+
+These were caught by tests, type checks, measurements or screenshot review, not by trusting generated code:
+
+1. **SQL error in the movement ledger.** The `UNION` of loads and unloads failed on SQLite ("ORDER BY not allowed in subqueries of compound statements") because the model's default ordering leaked into each half. Caught by the API tests; fixed by clearing the ordering on each half (`warehouse/views.py`).
+2. **Login blocked by a stale token.** A client still sending an expired `Authorization` header got a 401 from the *login* endpoint itself. Caught by a test; fixed by disabling authentication on the login view.
+3. **Password hashing made login take ~4.6 s.** Django's default PBKDF2 (1,000,000 iterations) was measured at 4.6 s per hash on this laptop, and the free hosting tier has even less CPU. It caused E2E timeouts. Switched to Argon2id with OWASP baseline parameters (~0.15 s measured) and added a test that pins the parameters (`accounts/hashers.py`).
+4. **16 MB icon bundle in dev mode.** Request profiling showed Vite pre-bundling the entire Tabler icon set on every cold page load. Replaced it with per-icon imports through `src/components/icons.ts`, and lazy-loaded the chart library for the dashboard only (cold load went from 4.3 s to 2.9 s).
+5. **Mobile details sheet covered the whole screen.** Seen in a screenshot; the Drawer now sizes to its content.
+6. **Mantine 9 API differences** (e.g. `Grid gutter` → `gap`) were caught by the TypeScript compiler.
+7. **Test-suite bugs, fixed rather than skipped:**
+   - label selectors that didn't account for the required-field asterisk
+   - a generated test password that Django's similarity validator rightly rejected because it resembled the generated username
+   - one long user-lifecycle test that needed `test.slow()`
+
+## Remaining uncertainty
+
+- The hosted deployment is verified only after it is deployed. Its status and URLs are recorded in the README.
+- Concurrency safety is proven at the database-constraint level (unit test) and through UI-level conflict scenarios (E2E). It was not load-tested with many truly simultaneous clients.
+- E2E timings were measured on a single Windows laptop with the project in a OneDrive folder. A slower evaluation machine would run the suite more slowly, but per-test timeouts leave generous headroom.
+
+## My own review
+
+<!-- Candidate: replace this section with your own words — what you read line by line,
+     what you changed or questioned, and what you verified manually (e.g. two-window sync,
+     mobile layout, user lifecycle). Keep it factual. -->
