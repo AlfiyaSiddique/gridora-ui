@@ -3,7 +3,8 @@
 ## Tools
 
 - **Claude Code** (Anthropic; Claude Opus model) running in the VS Code extension, used as a coding agent with terminal access on my machine.
-- No other AI tools were used. Libraries are listed in `package.json` and `requirements.txt`. No templates or other applicants' work were used.
+- **Copilot SDK in VS Code**, used for a documentation-only review of the assessment brief, `Design_Round.md` and this file, including the clarification below.
+- Libraries are listed in `package.json` and `requirements.txt`. No templates or other applicants' work were used.
 
 ## How AI was used
 
@@ -49,6 +50,7 @@ These were caught by tests, type checks, measurements or screenshot review, not 
 
 ## My own review
 
+- **Data-model and API decisions:** The agent proposed the schema and endpoint design; I reviewed them against the brief and the required workflows. One consequential choice is to keep each pallet row as one stay in stock and close it on unload, rather than maintain a separate current-stock table and movement ledger. That lets the live stock and historical occupancy come from the same records; the trade-off is that pallet relocation would need additional modeling. I also reviewed the use of database constraints for concurrent loads and a pallet-ID-based conditional unload, so a stale screen cannot unload a different pallet that later occupies the same location. These are the design points I considered worth explaining; listing ordinary routes by itself would not demonstrate additional ownership.
 - **Scope decisions:**
   - I chose the hosting stack: Render for the API, Neon PostgreSQL for the database, Vercel for the UI.
   - I questioned whether a sign-up page was needed and checked the brief: accounts are admin-created, so there is no self sign-up.
