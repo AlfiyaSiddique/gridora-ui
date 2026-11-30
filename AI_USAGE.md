@@ -49,6 +49,10 @@ These were caught by tests, type checks, measurements or screenshot review, not 
 
 ## My own review
 
-<!-- Candidate: replace this section with your own words — what you read line by line,
-     what you changed or questioned, and what you verified manually (e.g. two-window sync,
-     mobile layout, user lifecycle). Keep it factual. -->
+- **Scope decisions:**
+  - I chose the hosting stack: Render for the API, Neon PostgreSQL for the database, Vercel for the UI.
+  - I questioned whether a sign-up page was needed and checked the brief: accounts are admin-created, so there is no self sign-up.
+  - I considered organisation sign-up with configurable warehouses, and decided against it as outside the brief and too risky this late. It is recorded as future work in DESIGN.md §9.
+- **Changes I asked for:** a public home page in the same visual style, and clear "no public sign-up" messaging on it and on the login page.
+- **Running and deploying it myself:** I ran the API and UI locally, created both GitHub repositories, committed and pushed the code, and set up the Neon database, the Render service (including the hosted secrets) and the Vercel project.
+- **Understanding:** I asked for explanations of the parts I'll need to defend, such as the nearest-free-location suggestion (Manhattan distance from A1), and I use the private notes to trace each workflow through the code.
